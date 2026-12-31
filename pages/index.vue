@@ -147,8 +147,21 @@
 
                         <GalleryImage class="col-span-2 md:col-span-1" thumbnail-src="/img/gallery/D-3.jpg" />
 
-                        <GalleryImage class="col-span-full md:[aspect-ratio:16/9]" thumbnail-src="/img/gallery/A-D-4.webp" />
+                    </div>
+                </div>
+            </div>
+        </article>
+        <article class="h-auto py-10 bg-gradient-to-tr from-slate-900 to-slate-700 text-white">
+            <div class="flex items-center justify-center flex-col m-5">
+                <h1
+                    class="text-4xl font-bold text-center font-display tracking-wider selection:bg-maple-red-100 subpixel-antialiased">
+                    Work in progress
+                </h1>
+                <p class="pt-5 max-w-3xl text-center">A look at what is on our bench right now.</p>
 
+                <div class="container mx-auto py-8">
+                    <div class="flex flex-col items-center gap-6">
+                        <ProjectCard class="w-full max-w-4xl" v-for="project in projectsInProgress" :key="project.title" v-bind="project" />
                     </div>
                 </div>
             </div>
@@ -157,6 +170,11 @@
 </template>
 <script setup>
 const isOpen = ref(false)
+
+// Photos live in public/img/progress. An optional description shows under the title.
+const projectsInProgress = [
+    { title: 'N160AF', imageSrc: '/img/progress/N160AF.webp' },
+]
 
 definePageMeta({
     layout: "default",
