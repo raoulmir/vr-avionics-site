@@ -1,3 +1,7 @@
+<script setup>
+const currentYear = new Date().getFullYear()
+</script>
+
 <template>
     <div class="bg-maple-red-600">
         <AppHeader>
@@ -68,6 +72,6 @@
 
         </div>
 
-        <p>Copyright © 2025 VR Canada Avionics Inc.</p>
+        <p>Copyright © {{ currentYear }} VR Canada Avionics Inc.</p>
     </AppFooter>
 </template>
