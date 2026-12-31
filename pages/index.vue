@@ -138,6 +138,8 @@
 
                         <GalleryImage class="col-span-2 md:col-span-1" thumbnail-src="/img/gallery/D-3.jpg" />
 
+                        <GalleryImage class="col-span-full md:[aspect-ratio:16/9]" thumbnail-src="/img/gallery/A-D-4.webp" />
+
                     </div>
                 </div>
             </div>
