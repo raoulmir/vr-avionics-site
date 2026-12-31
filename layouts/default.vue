@@ -4,9 +4,9 @@ const currentYear = new Date().getFullYear()
 
 <template>
     <div class="bg-maple-red-600">
-        <AppHeader>
+        <header class="sticky top-0 z-50">
             <nav
-                class="sticky top-0 z-50 backdrop-blur-md bg-maple-red-600/50 h-16 pr-4 flex items-center justify-between md:divide-x divide-rose-50 border-b-4 border-b-maple-red-900/40">
+                class="backdrop-blur-md bg-maple-red-600/50 h-16 pr-4 flex items-center justify-between md:divide-x divide-rose-50 border-b-4 border-b-maple-red-900/40">
                 <!-- Website Logo (Left) -->
                 <div class="flex items-center gap-3
                  bg-slate-100 border-b-4 border-r border-r-slate-400/75 border-slate-900/75 rounded-tr-full
@@ -48,10 +48,10 @@ const currentYear = new Date().getFullYear()
                     </a>
                 </div>
             </nav>
-        </AppHeader>
+        </header>
         <slot />
     </div>
-    <AppFooter class="flex flex-col md:flex-row justify-between gap-2 m-4">
+    <footer class="flex flex-col md:flex-row justify-between gap-2 m-4">
         <div class="contact flex-col">
             <div class="flex gap-1">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-5 mt-1">
@@ -73,5 +73,5 @@ const currentYear = new Date().getFullYear()
         </div>
 
         <p>Copyright © {{ currentYear }} VR Canada Avionics Inc.</p>
-    </AppFooter>
+    </footer>
 </template>
